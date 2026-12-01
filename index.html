@@ -1,1 +1,164 @@
-<h1>Version 1: Auto-Deployed via GitHub Actions CI/CD!</h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jai | DevOps & Cloud Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #0f172a;
+            color: #f8fafc;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b, #0f172a);
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 1px solid #334155;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            color: #38bdf8;
+        }
+        header p {
+            color: #94a3b8;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+        .badge {
+            display: inline-block;
+            background: #10b98122;
+            color: #10b981;
+            border: 1px solid #10b981;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            margin-top: 15px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+            border-left: 4px solid #38bdf8;
+            padding-left: 12px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .card {
+            background: #1e293b;
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #334155;
+            transition: transform 0.2s, border-color 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+        .card h3 {
+            color: #f1f5f9;
+            margin-bottom: 10px;
+        }
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+        }
+        .tags {
+            margin-top: 15px;
+        }
+        .tag {
+            display: inline-block;
+            background: #0f172a;
+            color: #38bdf8;
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.8rem;
+            margin: 3px 3px 0 0;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            border-top: 1px solid #1e293b;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Hi, I'm Jai 👋</h1>
+        <p>Aspiring DevOps & Cloud Infrastructure Engineer</p>
+        <div class="badge">● Server Status: Online & Deployed via NGINX</div>
+    </header>
+
+    <div class="container">
+        <h2>Featured DevOps Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>TaskFlow Production Deployment</h3>
+                <p>Deployed a Spring Boot & MariaDB application on AWS EC2 with NGINX Reverse Proxy, systemd service management, and Swap memory optimization.</p>
+                <div class="tags">
+                    <span class="tag">AWS EC2</span>
+                    <span class="tag">NGINX</span>
+                    <span class="tag">Spring Boot</span>
+                    <span class="tag">MariaDB</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Server Watchdog & Alerting</h3>
+                <p>Automated Bash monitoring script tracking CPU, RAM, and Disk thresholds with lock-file anti-duplicacy and Gmail SMTP alerts.</p>
+                <div class="tags">
+                    <span class="tag">Bash</span>
+                    <span class="tag">Linux</span>
+                    <span class="tag">Cron</span>
+                    <span class="tag">SMTP</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Zero-Downtime Backup & Rollback</h3>
+                <p>Automated timestamped tar.gz backup engine with 7-day retention cleanup and health-check auto-rollback deployment guard.</p>
+                <div class="tags">
+                    <span class="tag">Shell Scripting</span>
+                    <span class="tag">Automation</span>
+                    <span class="tag">systemd</span>
+                </div>
+            </div>
+        </div>
+
+        <h2>Core Tech Stack</h2>
+        <div class="card">
+            <div class="tags">
+                <span class="tag">Ubuntu Linux</span>
+                <span class="tag">Bash Scripting</span>
+                <span class="tag">AWS (EC2, Security Groups)</span>
+                <span class="tag">NGINX Reverse Proxy</span>
+                <span class="tag">Git & GitHub</span>
+                <span class="tag">MariaDB / MySQL</span>
+                <span class="tag">Docker (Learning)</span>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        Built & Hosted by Jai on AWS EC2 • Powered by NGINX
+    </footer>
+
+</body>
+</html>
